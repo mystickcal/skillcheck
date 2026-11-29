@@ -3678,7 +3678,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/to-tickets/SKILL.md": {
-      "sha": "147b9df336c95e960ea8c3b579c778114e57ce42",
+      "sha": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-to-tickets",
@@ -3737,9 +3737,9 @@
           }
         },
         "github": {
-          "stars": 334123,
-          "lastPush": "2026-11-27T17:07:54Z",
-          "openIssuesAndPullRequests": 255,
+          "stars": 335330,
+          "lastPush": "2026-11-29T14:40:08Z",
+          "openIssuesAndPullRequests": 261,
           "license": "MIT",
           "archived": false
         },
@@ -3749,8 +3749,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "c252f6c817b7063d3810800bd3f4778c4f1ade761a59ebcae9efc93c0285ff17",
-        "analyzedAt": "2026-11-27T17:18:50.850Z",
+        "contentSha": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
+        "analyzedAt": "2026-11-29T16:04:46.117Z",
         "updatedAt": null,
         "qualityScore": 0
       }
