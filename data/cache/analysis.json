@@ -3295,7 +3295,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement/SKILL.md": {
-      "sha": "bd49e472984c7b99aac40286fdae749bb955a842",
+      "sha": "0ec4ea9e7a39a91043659dc7b349948e291b472f",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement",
@@ -3354,9 +3354,9 @@
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 337275,
+          "lastPush": "2026-11-30T22:42:24Z",
+          "openIssuesAndPullRequests": 259,
           "license": "MIT",
           "archived": false
         },
@@ -3366,8 +3366,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "483bdc4ccf4ac31d86ac7beeaa0d0db80313e71e120bb8c59b3196ae5decd53d",
-        "analyzedAt": "2026-10-20T18:47:19.874Z"
+        "contentSha": "298fe87b7802b256604ee76339aa16bc4f3714acf7b0508d8f9de85eabfe5779",
+        "analyzedAt": "2026-12-02T04:03:28.206Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/ask-matt/SKILL.md": {
