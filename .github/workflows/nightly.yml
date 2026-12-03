@@ -6,12 +6,10 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
-  group: pages
+  group: nightly-ingest
   cancel-in-progress: false
 
 jobs:
@@ -20,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 20
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -33,23 +31,6 @@ jobs:
           INGEST_SKILLSSH_MAX: "200"
           INGEST_SKILLSSH_POOL: "4000"
         run: npm run ingest
-      - name: Commit data to main
-        run: |
-          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
-            echo "Refusing to publish ingested data from $GITHUB_REF. Nightly publish runs on main."
-            exit 1
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then
-            echo "No data changes."
-          else
-            git commit -m "Update ingested skill metadata"
-            git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
-          fi
       - run: npm test
       - run: npm run build
         env:
@@ -60,17 +41,34 @@ jobs:
           PUBLIC_UMAMI_SRC: ${{ vars.PUBLIC_UMAMI_SRC }}
           PUBLIC_UMAMI_WEBSITE_ID: ${{ vars.PUBLIC_UMAMI_WEBSITE_ID }}
           PUBLIC_GA4_MEASUREMENT_ID: G-BNS7F8KX6P
-      - uses: actions/upload-pages-artifact@v3
+      - name: Seal data proposal
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git diff --quiet -- . ':(exclude)data'
+          git ls-files --others --exclude-standard -z > "$RUNNER_TEMP/skillcheck-untracked"
+          test ! -s "$RUNNER_TEMP/skillcheck-untracked"
+          allowed=(data/cache/analysis.json data/cache/github.json data/skills.json)
+          git diff --quiet -- . ':(exclude)data/cache/analysis.json' ':(exclude)data/cache/github.json' ':(exclude)data/skills.json'
+          proposal="$RUNNER_TEMP/skillcheck-proposal"
+          mkdir -m 700 -p "$proposal/data/cache"
+          total=0
+          for path in "${allowed[@]}"; do
+            test -f "$path"
+            test "$(realpath "$path")" = "$GITHUB_WORKSPACE/$path"
+            node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "$path"
+            total=$((total + $(stat -c %s "$path")))
+            test "$total" -le 33554432
+            cp "$path" "$proposal/$path"
+          done
+          printf '%s\n' "$GITHUB_SHA" > "$proposal/base-sha.txt"
+          printf '%s\n' "$GITHUB_RUN_ID" > "$proposal/run-id.txt"
+          (cd "$proposal" && sha256sum base-sha.txt run-id.txt "${allowed[@]}" > sha256sums.txt)
+      - name: Preserve reviewed-ingest proposal input
+        uses: actions/upload-artifact@v4
         with:
-          path: dist
-
-  deploy:
-    needs: ingest
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          name: skillcheck-ingest-proposal
+          path: ${{ runner.temp }}/skillcheck-proposal
+          if-no-files-found: error
+          retention-days: 3
