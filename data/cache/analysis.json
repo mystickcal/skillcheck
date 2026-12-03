@@ -6228,7 +6228,7 @@
       }
     },
     "https://github.com/openclaw/openclaw|skills/summarize/SKILL.md": {
-      "sha": "b6c08a9ddf21e1212a7e9c4cf118b0ba4b87bf92",
+      "sha": "952d08c11df6464ba518eb7e3f7b14d05454c28a",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-openclaw-openclaw-skills-summarize",
@@ -6291,9 +6291,9 @@
           }
         },
         "github": {
-          "stars": 392771,
-          "lastPush": "2026-10-20T19:30:27Z",
-          "openIssuesAndPullRequests": 9725,
+          "stars": 395600,
+          "lastPush": "2026-12-03T08:45:49Z",
+          "openIssuesAndPullRequests": 9648,
           "license": "MIT",
           "archived": false
         },
@@ -6303,8 +6303,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "b6d9be0ff47e646280a0ff40203823d7ca36913ab1bea25575b2de4afb3cc0df",
-        "analyzedAt": "2026-10-20T19:32:13.216Z",
+        "contentSha": "12e96fda8b20b60fb3750863cca789b63a2ff00599b839658b9a0e8669001600",
+        "analyzedAt": "2026-12-03T08:47:35.144Z",
         "updatedAt": null,
         "qualityScore": 0
       }
