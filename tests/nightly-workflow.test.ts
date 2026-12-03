@@ -17,6 +17,7 @@ describe("nightly data proposals", () => {
     expect(nightly).toContain("git diff --quiet HEAD");
     expect(nightly).toContain("data/cache/analysis.json data/cache/github.json data/skills.json");
     expect(nightly).toContain("mktemp -d");
+    expect(nightly).toContain("total > 48 * 1024 * 1024");
     expect(nightly).toContain("sha256sum base-sha.txt run-id.txt run-attempt.txt");
     expect(nightly).toContain("actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02");
   });

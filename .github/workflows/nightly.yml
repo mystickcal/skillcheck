@@ -63,7 +63,12 @@ jobs:
             test "$(realpath "$path")" = "$GITHUB_WORKSPACE/$path"
             node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "$path"
             total=$((total + $(stat -c %s "$path")))
-            test "$total" -le 33554432
+            # The existing tracked inputs already total 34.9 MB. Keep a fixed
+            # 48 MiB aggregate limit for this public, exact three-file proposal.
+            if (( total > 48 * 1024 * 1024 )); then
+              printf 'Generated proposal exceeds 48 MiB after %s (%s bytes)\n' "$path" "$total" >&2
+              exit 1
+            fi
             (set -o noclobber; cat -- "$path" > "$proposal/$path")
           done
           printf '%s\n' "$GITHUB_SHA" > "$proposal/base-sha.txt"
