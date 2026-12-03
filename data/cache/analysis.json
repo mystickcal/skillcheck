@@ -792,7 +792,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/setup-matt-pocock-skills/SKILL.md": {
-      "sha": "2df0b07981718fa5d9a51526dfbcaee87e3a543d",
+      "sha": "340649698be88cfc5ae596c4788f3e5f5716563a",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-setup-matt-pocock-skills",
@@ -855,9 +855,9 @@
           }
         },
         "github": {
-          "stars": 304553,
-          "lastPush": "2026-10-27T07:44:25Z",
-          "openIssuesAndPullRequests": 199,
+          "stars": 338410,
+          "lastPush": "2026-12-03T14:31:42Z",
+          "openIssuesAndPullRequests": 254,
           "license": "MIT",
           "archived": false
         },
@@ -867,8 +867,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed",
-        "analyzedAt": "2026-10-27T13:09:58.952Z",
+        "contentSha": "0a2380340df46d19d939a6041eb392d29d7db34e69fb3c4efd37246b8f68c784",
+        "analyzedAt": "2026-12-03T16:06:16.399Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -3222,7 +3222,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/code-review/SKILL.md": {
-      "sha": "83183e0ad36fd0eef25d37c7e483284b7e34c1f0",
+      "sha": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-code-review",
@@ -3276,9 +3276,9 @@
           }
         },
         "github": {
-          "stars": 306264,
-          "lastPush": "2026-10-29T10:43:06Z",
-          "openIssuesAndPullRequests": 204,
+          "stars": 338410,
+          "lastPush": "2026-12-03T14:31:42Z",
+          "openIssuesAndPullRequests": 254,
           "license": "MIT",
           "archived": false
         },
@@ -3288,8 +3288,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
-        "analyzedAt": "2026-10-29T14:08:23.003Z",
+        "contentSha": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
+        "analyzedAt": "2026-12-03T16:06:16.517Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -18972,6 +18972,79 @@
         "registry": null,
         "contentSha": "785fb273161db98f95422c69eb4f3dfdb3b7f7737bdf2d2c67fd833b9f5fec41",
         "analyzedAt": "2026-11-30T20:02:29.249Z",
+        "updatedAt": null,
+        "qualityScore": 0
+      }
+    },
+    "https://github.com/mattpocock/skills|skills/in-progress/perfect-docs/SKILL.md": {
+      "sha": "bc7f1c6302bd847b8a98a7e2dc9096e3c36c9379",
+      "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
+      "record": {
+        "id": "gh-mattpocock-skills-skills-in-progress-perfect-docs",
+        "name": "perfect-docs",
+        "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+        "sourceUrl": "https://www.skills.sh/mattpocock/skills/perfect-docs",
+        "repo": "https://github.com/mattpocock/skills",
+        "path": "skills/in-progress/perfect-docs/SKILL.md",
+        "author": "mattpocock",
+        "tags": [],
+        "category": "uncategorized",
+        "frontmatterKeys": [
+          "name",
+          "description"
+        ],
+        "sources": [
+          {
+            "name": "skills.sh",
+            "url": "https://www.skills.sh/mattpocock/skills/perfect-docs"
+          }
+        ],
+        "bins": [],
+        "env": [],
+        "tools": [],
+        "hasScriptsDir": false,
+        "mentionsNetwork": false,
+        "compatibility": {
+          "claude-code": {
+            "status": "compatible",
+            "reasons": [
+              "Claude Code can load this file. description is the field it uses to decide when to apply the skill, and name falls back to the directory name."
+            ]
+          },
+          "codex": {
+            "status": "compatible",
+            "reasons": [
+              "Codex can load this file. The current parser requires a non-empty description and a name of at most 64 characters. Extra frontmatter keys are ignored."
+            ]
+          },
+          "hermes": {
+            "status": "compatible",
+            "reasons": [
+              "Hermes can load this file. The validator requires name, description, and a body after frontmatter."
+            ]
+          },
+          "openclaw": {
+            "status": "compatible",
+            "reasons": [
+              "OpenClaw loads a skill that has name and description. With no metadata.openclaw block, the skill stays eligible unless config disables it."
+            ]
+          }
+        },
+        "github": {
+          "stars": 338410,
+          "lastPush": "2026-12-03T14:31:42Z",
+          "openIssuesAndPullRequests": 254,
+          "license": "MIT",
+          "archived": false
+        },
+        "health": "active",
+        "scan": {
+          "label": "scanned, no flags",
+          "flags": []
+        },
+        "registry": null,
+        "contentSha": "77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2",
+        "analyzedAt": "2026-12-03T16:06:16.672Z",
         "updatedAt": null,
         "qualityScore": 0
       }
