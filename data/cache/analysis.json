@@ -643,7 +643,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/improve-codebase-architecture/SKILL.md": {
-      "sha": "f1eabb568464f03ae79a3346fc1918fdde6d8285",
+      "sha": "db3607813c0ed43f546253376f7389a091f39ca7",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-improve-codebase-architecture",
@@ -702,9 +702,9 @@
           }
         },
         "github": {
-          "stars": 306264,
-          "lastPush": "2026-10-29T10:43:06Z",
-          "openIssuesAndPullRequests": 204,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -714,8 +714,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
-        "analyzedAt": "2026-10-29T14:08:22.703Z",
+        "contentSha": "94c7082a62baa44c612e007c2f33d5a2b71a450ee80fe5d137c2bc69ef95fa26",
+        "analyzedAt": "2026-12-04T15:45:35.100Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -792,7 +792,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/setup-matt-pocock-skills/SKILL.md": {
-      "sha": "2df0b07981718fa5d9a51526dfbcaee87e3a543d",
+      "sha": "1b13013a206022b37cc2dffad104834c52792777",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-setup-matt-pocock-skills",
@@ -855,9 +855,9 @@
           }
         },
         "github": {
-          "stars": 304553,
-          "lastPush": "2026-10-27T07:44:25Z",
-          "openIssuesAndPullRequests": 199,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -867,8 +867,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed",
-        "analyzedAt": "2026-10-27T13:09:58.952Z",
+        "contentSha": "3c44c6133cdf6cbb087d3d52c2e29856adfbbecc844e29ec07014fdfc6412ad6",
+        "analyzedAt": "2026-12-04T15:45:35.240Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -2780,7 +2780,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/prototype/SKILL.md": {
-      "sha": "a0044501fe0d385b4d8575b610188ede9b236ccf",
+      "sha": "ef68f24204c3062ddf76c6450f7fa0713854f77d",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-prototype",
@@ -2834,9 +2834,9 @@
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -2846,8 +2846,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
-        "analyzedAt": "2026-10-20T18:47:18.674Z"
+        "contentSha": "04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a",
+        "analyzedAt": "2026-12-04T15:45:35.394Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/productivity/grilling/SKILL.md": {
@@ -2924,7 +2926,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/domain-modeling/SKILL.md": {
-      "sha": "a4438c6879c517d1a08e2b5fbca049b632688dfe",
+      "sha": "310b16e0b7147a1f566921273829574c11e02b39",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-domain-modeling",
@@ -2950,37 +2952,41 @@
         "env": [],
         "tools": [],
         "hasScriptsDir": false,
-        "mentionsNetwork": false,
+        "mentionsNetwork": true,
         "compatibility": {
           "claude-code": {
             "status": "compatible",
             "reasons": [
-              "Claude Code can load this file. description is the field it uses to decide when to apply the skill, and name falls back to the directory name."
+              "Claude Code can load this file. description is the field it uses to decide when to apply the skill, and name falls back to the directory name.",
+              "The skill text mentions a network command or an http URL."
             ]
           },
           "codex": {
             "status": "compatible",
             "reasons": [
-              "Codex can load this file. The current parser requires a non-empty description and a name of at most 64 characters. Extra frontmatter keys are ignored."
+              "Codex can load this file. The current parser requires a non-empty description and a name of at most 64 characters. Extra frontmatter keys are ignored.",
+              "The skill text mentions a network command or an http URL."
             ]
           },
           "hermes": {
             "status": "compatible",
             "reasons": [
-              "Hermes can load this file. The validator requires name, description, and a body after frontmatter."
+              "Hermes can load this file. The validator requires name, description, and a body after frontmatter.",
+              "The skill text mentions a network command or an http URL."
             ]
           },
           "openclaw": {
             "status": "compatible",
             "reasons": [
-              "OpenClaw loads a skill that has name and description. With no metadata.openclaw block, the skill stays eligible unless config disables it."
+              "OpenClaw loads a skill that has name and description. With no metadata.openclaw block, the skill stays eligible unless config disables it.",
+              "The skill text mentions a network command or an http URL."
             ]
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -2990,8 +2996,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
-        "analyzedAt": "2026-10-20T18:47:18.983Z"
+        "contentSha": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
+        "analyzedAt": "2026-12-04T15:45:35.502Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/productivity/teach/SKILL.md": {
@@ -3222,7 +3230,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/code-review/SKILL.md": {
-      "sha": "83183e0ad36fd0eef25d37c7e483284b7e34c1f0",
+      "sha": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-code-review",
@@ -3276,9 +3284,9 @@
           }
         },
         "github": {
-          "stars": 306264,
-          "lastPush": "2026-10-29T10:43:06Z",
-          "openIssuesAndPullRequests": 204,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -3288,14 +3296,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
-        "analyzedAt": "2026-10-29T14:08:23.003Z",
+        "contentSha": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
+        "analyzedAt": "2026-12-04T15:45:35.699Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement/SKILL.md": {
-      "sha": "0ec4ea9e7a39a91043659dc7b349948e291b472f",
+      "sha": "0bdad7612a70fdf6f6dbd7be50eac9f6969a2318",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement",
@@ -3354,9 +3362,9 @@
           }
         },
         "github": {
-          "stars": 337275,
-          "lastPush": "2026-11-30T22:42:24Z",
-          "openIssuesAndPullRequests": 259,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -3366,14 +3374,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "298fe87b7802b256604ee76339aa16bc4f3714acf7b0508d8f9de85eabfe5779",
-        "analyzedAt": "2026-12-02T04:03:28.206Z",
+        "contentSha": "2012221c05eab3e98073ef075d67e1e9b34c2319082c79f9048fac519925727c",
+        "analyzedAt": "2026-12-04T15:45:35.806Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/ask-matt/SKILL.md": {
-      "sha": "4bfeeb61dae548b8b7754c4fba7bd40ab3926099",
+      "sha": "8d6256be93d5ab480a61351c63ea23d3261dfd8a",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-ask-matt",
@@ -3436,9 +3444,9 @@
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -3448,12 +3456,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "1371f5ce005de0992a44b137748bfb960a56948aa9871b405fe9d90b24332e3c",
-        "analyzedAt": "2026-10-20T18:47:20.023Z"
+        "contentSha": "7ad2ba121e1778e1901dbeb7da76daed2c640c8c6d08800243a0bd2abe071110",
+        "analyzedAt": "2026-12-04T15:45:35.997Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/wayfinder/SKILL.md": {
-      "sha": "975d6bf9c0a49d18a651f3335e0b4dcf8650fe31",
+      "sha": "ae9a3a3884a978e7661e65bf3b08c30699659e27",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-wayfinder",
@@ -3512,9 +3522,9 @@
           }
         },
         "github": {
-          "stars": 306264,
-          "lastPush": "2026-10-29T10:43:06Z",
-          "openIssuesAndPullRequests": 204,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -3524,8 +3534,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
-        "analyzedAt": "2026-10-29T14:08:23.155Z",
+        "contentSha": "5faf3fc7b4beb2db8cf1f9d1e2610225f2d8d3e8fd0a7d47cf5818590ed15827",
+        "analyzedAt": "2026-12-04T15:45:36.145Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -4802,7 +4812,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement-spec/SKILL.md": {
-      "sha": "73d36c23958bd04423ba3ded1c90ff0d0b858b72",
+      "sha": "d7e58a82322099dc429be410d6558505f0d861d0",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement-spec",
@@ -4861,9 +4871,9 @@
           }
         },
         "github": {
-          "stars": 306264,
-          "lastPush": "2026-10-29T10:43:06Z",
-          "openIssuesAndPullRequests": 204,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -4873,14 +4883,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
-        "analyzedAt": "2026-10-29T14:08:23.512Z",
+        "contentSha": "0adfffd213d66b2bf148027a5b8ac914b5956e16fa7140626999c27e67c27442",
+        "analyzedAt": "2026-12-04T15:45:36.286Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/retro/SKILL.md": {
-      "sha": "12149acf2dd23b4514dec57b04a6293eaa1352fa",
+      "sha": "9b22ff709f52cb435371bf75dfafca6fd4d1220d",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-retro",
@@ -4939,9 +4949,9 @@
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
           "license": "MIT",
           "archived": false
         },
@@ -4951,8 +4961,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
-        "analyzedAt": "2026-10-20T18:47:23.188Z"
+        "contentSha": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
+        "analyzedAt": "2026-12-04T15:45:36.429Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/pr/SKILL.md": {
@@ -6557,7 +6569,7 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "abfbf7334f073e590bab19d66df6b9de6de7d076",
+      "sha": "c8085d3d0dfe98c4bd510be587447c85fa3ec919",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
@@ -6617,9 +6629,9 @@
           }
         },
         "github": {
-          "stars": 484623,
-          "lastPush": "2026-11-30T19:20:18Z",
-          "openIssuesAndPullRequests": 1067,
+          "stars": 489255,
+          "lastPush": "2026-12-04T15:39:06Z",
+          "openIssuesAndPullRequests": 1193,
           "license": "MIT",
           "archived": false
         },
@@ -6629,8 +6641,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "d1d6542ac7bdc66ebdf348e36dbd045ed4309c352a7c3b38decf16abb3767adc",
-        "analyzedAt": "2026-11-30T20:02:24.506Z",
+        "contentSha": "46ab7e211c1a1cf55c1471ea2e9b60b8a0c5cf27a7447e1008f11c4648ecf68c",
+        "analyzedAt": "2026-12-04T15:45:32.280Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -18972,6 +18984,79 @@
         "registry": null,
         "contentSha": "785fb273161db98f95422c69eb4f3dfdb3b7f7737bdf2d2c67fd833b9f5fec41",
         "analyzedAt": "2026-11-30T20:02:29.249Z",
+        "updatedAt": null,
+        "qualityScore": 0
+      }
+    },
+    "https://github.com/mattpocock/skills|skills/in-progress/perfect-docs/SKILL.md": {
+      "sha": "bc7f1c6302bd847b8a98a7e2dc9096e3c36c9379",
+      "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
+      "record": {
+        "id": "gh-mattpocock-skills-skills-in-progress-perfect-docs",
+        "name": "perfect-docs",
+        "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+        "sourceUrl": "https://www.skills.sh/mattpocock/skills/perfect-docs",
+        "repo": "https://github.com/mattpocock/skills",
+        "path": "skills/in-progress/perfect-docs/SKILL.md",
+        "author": "mattpocock",
+        "tags": [],
+        "category": "uncategorized",
+        "frontmatterKeys": [
+          "name",
+          "description"
+        ],
+        "sources": [
+          {
+            "name": "skills.sh",
+            "url": "https://www.skills.sh/mattpocock/skills/perfect-docs"
+          }
+        ],
+        "bins": [],
+        "env": [],
+        "tools": [],
+        "hasScriptsDir": false,
+        "mentionsNetwork": false,
+        "compatibility": {
+          "claude-code": {
+            "status": "compatible",
+            "reasons": [
+              "Claude Code can load this file. description is the field it uses to decide when to apply the skill, and name falls back to the directory name."
+            ]
+          },
+          "codex": {
+            "status": "compatible",
+            "reasons": [
+              "Codex can load this file. The current parser requires a non-empty description and a name of at most 64 characters. Extra frontmatter keys are ignored."
+            ]
+          },
+          "hermes": {
+            "status": "compatible",
+            "reasons": [
+              "Hermes can load this file. The validator requires name, description, and a body after frontmatter."
+            ]
+          },
+          "openclaw": {
+            "status": "compatible",
+            "reasons": [
+              "OpenClaw loads a skill that has name and description. With no metadata.openclaw block, the skill stays eligible unless config disables it."
+            ]
+          }
+        },
+        "github": {
+          "stars": 339171,
+          "lastPush": "2026-12-04T15:41:11Z",
+          "openIssuesAndPullRequests": 251,
+          "license": "MIT",
+          "archived": false
+        },
+        "health": "active",
+        "scan": {
+          "label": "scanned, no flags",
+          "flags": []
+        },
+        "registry": null,
+        "contentSha": "77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2",
+        "analyzedAt": "2026-12-04T15:45:36.610Z",
         "updatedAt": null,
         "qualityScore": 0
       }
