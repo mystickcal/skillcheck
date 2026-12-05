@@ -874,7 +874,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/productivity/handoff/SKILL.md": {
-      "sha": "a224edc643a20ddb989f9bca1547440169159810",
+      "sha": "d71825f2bcfb10e2f60ef00866952c9d28213584",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-productivity-handoff",
@@ -934,9 +934,9 @@
           }
         },
         "github": {
-          "stars": 293096,
-          "lastPush": "2026-10-13T08:46:40Z",
-          "openIssuesAndPullRequests": 187,
+          "stars": 340175,
+          "lastPush": "2026-12-05T12:05:08Z",
+          "openIssuesAndPullRequests": 245,
           "license": "MIT",
           "archived": false
         },
@@ -946,8 +946,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "4cbb043950dad2ffd3662ff1a5a0b51ae676004b5cae10e3787e8ee7a4ee69d3",
-        "analyzedAt": "2026-10-16T04:45:42.819Z"
+        "contentSha": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
+        "analyzedAt": "2026-12-05T16:10:59.620Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/inference-sh/skills|tools/utilities/agent-browser/SKILL.md": {
@@ -2853,7 +2855,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/productivity/grilling/SKILL.md": {
-      "sha": "d2f09a18e6a6c65c55f1271ba08dfeaf06f0bed3",
+      "sha": "692b3210bcb2cfc964038c543634898fd20fe0ae",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-productivity-grilling",
@@ -2907,9 +2909,9 @@
           }
         },
         "github": {
-          "stars": 306264,
-          "lastPush": "2026-10-29T10:43:06Z",
-          "openIssuesAndPullRequests": 204,
+          "stars": 340175,
+          "lastPush": "2026-12-05T12:05:08Z",
+          "openIssuesAndPullRequests": 245,
           "license": "MIT",
           "archived": false
         },
@@ -2919,8 +2921,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
-        "analyzedAt": "2026-10-29T14:08:22.903Z",
+        "contentSha": "14aa5e1d1e8c7b39d2e6a035a330b704c509304130a9f512c15b64a1b016c8fd",
+        "analyzedAt": "2026-12-05T16:10:59.468Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -4812,7 +4814,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement-spec/SKILL.md": {
-      "sha": "d7e58a82322099dc429be410d6558505f0d861d0",
+      "sha": "df8aaa393c2e704f10fddff348fb4699d3d31887",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement-spec",
@@ -4871,9 +4873,9 @@
           }
         },
         "github": {
-          "stars": 339171,
-          "lastPush": "2026-12-04T15:41:11Z",
-          "openIssuesAndPullRequests": 251,
+          "stars": 340175,
+          "lastPush": "2026-12-05T12:05:08Z",
+          "openIssuesAndPullRequests": 245,
           "license": "MIT",
           "archived": false
         },
@@ -4883,8 +4885,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "0adfffd213d66b2bf148027a5b8ac914b5956e16fa7140626999c27e67c27442",
-        "analyzedAt": "2026-12-04T15:45:36.286Z",
+        "contentSha": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
+        "analyzedAt": "2026-12-05T16:10:59.799Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -6569,7 +6571,7 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "c8085d3d0dfe98c4bd510be587447c85fa3ec919",
+      "sha": "790ece2995e82147094cfa750be93830e5ffb2ae",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
@@ -6629,9 +6631,9 @@
           }
         },
         "github": {
-          "stars": 489255,
-          "lastPush": "2026-12-04T15:39:06Z",
-          "openIssuesAndPullRequests": 1193,
+          "stars": 490228,
+          "lastPush": "2026-12-05T16:09:29Z",
+          "openIssuesAndPullRequests": 1231,
           "license": "MIT",
           "archived": false
         },
@@ -6641,8 +6643,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "46ab7e211c1a1cf55c1471ea2e9b60b8a0c5cf27a7447e1008f11c4648ecf68c",
-        "analyzedAt": "2026-12-04T15:45:32.280Z",
+        "contentSha": "a8ed0ac898d5529b962703994c458005ade71e546ec101876c182b21f6f9c238",
+        "analyzedAt": "2026-12-05T16:10:56.957Z",
         "updatedAt": null,
         "qualityScore": 0
       }
