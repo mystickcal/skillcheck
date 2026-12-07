@@ -792,7 +792,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/setup-matt-pocock-skills/SKILL.md": {
-      "sha": "1b13013a206022b37cc2dffad104834c52792777",
+      "sha": "200b2da1d7b759971d3c2fa9a2f4aabfe671c9e0",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-setup-matt-pocock-skills",
@@ -855,9 +855,9 @@
           }
         },
         "github": {
-          "stars": 339171,
-          "lastPush": "2026-12-04T15:41:11Z",
-          "openIssuesAndPullRequests": 251,
+          "stars": 341904,
+          "lastPush": "2026-12-07T11:12:22Z",
+          "openIssuesAndPullRequests": 240,
           "license": "MIT",
           "archived": false
         },
@@ -867,8 +867,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "3c44c6133cdf6cbb087d3d52c2e29856adfbbecc844e29ec07014fdfc6412ad6",
-        "analyzedAt": "2026-12-04T15:45:35.240Z",
+        "contentSha": "14c6910d9475413c7f5bc515de24d2e1534b221b0e41ef13cc3fc828b66e43f5",
+        "analyzedAt": "2026-12-07T20:35:37.815Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -4734,7 +4734,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/in-progress/setup-ts-deep-modules/SKILL.md": {
-      "sha": "7e30047eaeda175de5d93886596a37baf365bb90",
+      "sha": "75d5b870da2d71c08e86dbf24ebb29f78ffcbd4e",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-in-progress-setup-ts-deep-modules",
@@ -4797,9 +4797,9 @@
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 341904,
+          "lastPush": "2026-12-07T11:12:22Z",
+          "openIssuesAndPullRequests": 240,
           "license": "MIT",
           "archived": false
         },
@@ -4809,8 +4809,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "29acca66ac99d4532e2a6f0370d8125d7cba1e87c9ac66573203c75189d3e6c7",
-        "analyzedAt": "2026-10-20T18:47:22.907Z"
+        "contentSha": "c7356ee122a8a60d9f95d08d4a73b1156387699f91147a16e21c45e55af65a29",
+        "analyzedAt": "2026-12-07T20:35:37.948Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement-spec/SKILL.md": {
