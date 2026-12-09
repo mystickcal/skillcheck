@@ -2855,7 +2855,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/productivity/grilling/SKILL.md": {
-      "sha": "692b3210bcb2cfc964038c543634898fd20fe0ae",
+      "sha": "bfbc297f16d840487f8682b91d40cd8004b1f8ce",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-productivity-grilling",
@@ -2909,9 +2909,9 @@
           }
         },
         "github": {
-          "stars": 340175,
-          "lastPush": "2026-12-05T12:05:08Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 343596,
+          "lastPush": "2026-12-09T11:24:15Z",
+          "openIssuesAndPullRequests": 241,
           "license": "MIT",
           "archived": false
         },
@@ -2921,8 +2921,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "14aa5e1d1e8c7b39d2e6a035a330b704c509304130a9f512c15b64a1b016c8fd",
-        "analyzedAt": "2026-12-05T16:10:59.468Z",
+        "contentSha": "f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
+        "analyzedAt": "2026-12-09T22:07:51.539Z",
         "updatedAt": null,
         "qualityScore": 0
       }
