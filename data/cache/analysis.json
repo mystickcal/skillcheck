@@ -721,7 +721,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/tdd/SKILL.md": {
-      "sha": "01eadaa34e7c9a63a67d6dc3cce1cc81b0e49985",
+      "sha": "2b63efb42ec0ed6884b33a2e4e0bf9eb3383a1dd",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-tdd",
@@ -775,9 +775,9 @@
           }
         },
         "github": {
-          "stars": 293096,
-          "lastPush": "2026-10-13T08:46:40Z",
-          "openIssuesAndPullRequests": 187,
+          "stars": 345046,
+          "lastPush": "2026-12-11T13:50:02Z",
+          "openIssuesAndPullRequests": 232,
           "license": "MIT",
           "archived": false
         },
@@ -787,8 +787,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "5505d25bbaa8fc14a79e4d20163936958992a2995b7f1dd1d6197edc9ed722e0",
-        "analyzedAt": "2026-10-16T04:45:42.006Z"
+        "contentSha": "b180fc844c93498d5b159496f6b6a8c70c91fcf758119b3a1d3137d67c3c55de",
+        "analyzedAt": "2026-12-12T00:14:26.878Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/setup-matt-pocock-skills/SKILL.md": {
@@ -6652,7 +6654,7 @@
       }
     },
     "https://github.com/obra/superpowers|skills/brainstorming/SKILL.md": {
-      "sha": "9eb0edc7fedf26e1d3e2f3f223e5bcc5058aed6a",
+      "sha": "742286abdee17f63de7dde95b3e665ab0ebea124",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-brainstorming",
@@ -6710,9 +6712,9 @@
           }
         },
         "github": {
-          "stars": 312248,
-          "lastPush": "2026-11-03T23:24:58Z",
-          "openIssuesAndPullRequests": 326,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -6722,14 +6724,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "2c9ca71f94886f9ca9f4aef055f7cafb3e1a9bdf3aeebf8f4cb547c69405d207",
-        "analyzedAt": "2026-11-04T15:14:26.276Z",
+        "contentSha": "76fc1645fc9f1d0945e523808d7cbcc4df5edc03dfa6b634f52bc20d7f7733d3",
+        "analyzedAt": "2026-12-12T00:14:28.061Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/obra/superpowers|skills/systematic-debugging/SKILL.md": {
-      "sha": "62fc752aaef59a8bbed5d305f4cadc60f8ae07ed",
+      "sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-systematic-debugging",
@@ -6783,9 +6785,9 @@
           }
         },
         "github": {
-          "stars": 302529,
-          "lastPush": "2026-10-20T15:30:53Z",
-          "openIssuesAndPullRequests": 393,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -6800,14 +6802,14 @@
           ]
         },
         "registry": null,
-        "contentSha": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202",
-        "analyzedAt": "2026-10-20T19:32:23.542Z",
+        "contentSha": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
+        "analyzedAt": "2026-12-12T00:14:28.197Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/obra/superpowers|skills/writing-plans/SKILL.md": {
-      "sha": "4cf0275d88d67aa4ef09f4bbca9970ed6ff74a00",
+      "sha": "28c09bbf30026af83b23a6f51749f6cbbe65b7df",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-writing-plans",
@@ -6861,9 +6863,9 @@
           }
         },
         "github": {
-          "stars": 302529,
-          "lastPush": "2026-10-20T15:30:53Z",
-          "openIssuesAndPullRequests": 393,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -6873,8 +6875,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "a6c67c1900064347c2a329990dd3c555657c51c3ec53b259a08aa01a2c26139a",
-        "analyzedAt": "2026-10-20T19:32:23.687Z",
+        "contentSha": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
+        "analyzedAt": "2026-12-12T00:14:28.356Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -6953,7 +6955,7 @@
       }
     },
     "https://github.com/obra/superpowers|skills/requesting-code-review/SKILL.md": {
-      "sha": "68d338a58ecdd8b77bfbb519b781ef223dbbb842",
+      "sha": "be75605981baf26ef0b1d450129894c8fbb92c52",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-requesting-code-review",
@@ -7007,9 +7009,9 @@
           }
         },
         "github": {
-          "stars": 302529,
-          "lastPush": "2026-10-20T15:30:53Z",
-          "openIssuesAndPullRequests": 393,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -7019,8 +7021,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "2180e14a448e9410bec88e6646a2d1f0ce7fdd58de27388c1e052e929679d2bc",
-        "analyzedAt": "2026-10-20T19:32:23.987Z",
+        "contentSha": "945314838339f49893344b64a86a3efc6cefba961a369595d46d7c16ca82d331",
+        "analyzedAt": "2026-12-12T00:14:28.518Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -7172,7 +7174,7 @@
       }
     },
     "https://github.com/obra/superpowers|skills/executing-plans/SKILL.md": {
-      "sha": "ea23196d745043eefb0287387112825d2ca99f05",
+      "sha": "b6c166c6fa75ae20ee19e37708ea0119089d21db",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-executing-plans",
@@ -7226,9 +7228,9 @@
           }
         },
         "github": {
-          "stars": 312248,
-          "lastPush": "2026-11-03T23:24:58Z",
-          "openIssuesAndPullRequests": 326,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -7238,14 +7240,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "deaf176fa179827e80f2ea3101db3ea90fdf562ebef340eba761e4687940f5f5",
-        "analyzedAt": "2026-11-04T15:14:26.436Z",
+        "contentSha": "a567f05258a0613e5dce5f00c4e56a0d1be10f58278f8de0855365135890f45e",
+        "analyzedAt": "2026-12-12T00:14:28.768Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/obra/superpowers|skills/subagent-driven-development/SKILL.md": {
-      "sha": "45195787cb3f5d141af203e2fdc12f158be14522",
+      "sha": "a58a66434953139af6c04fde9afd69028f96eb80",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-subagent-driven-development",
@@ -7299,9 +7301,9 @@
           }
         },
         "github": {
-          "stars": 312248,
-          "lastPush": "2026-11-03T23:24:58Z",
-          "openIssuesAndPullRequests": 326,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -7311,8 +7313,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "1baf70e307bde682c462513c86116333f1f066168c6710f45145bf5f0b00828d",
-        "analyzedAt": "2026-11-04T15:14:26.563Z",
+        "contentSha": "f1fb1d55d7d3b98b35c6991851fbdcb8183ea9c72fa95e87513e3e643eb6d25c",
+        "analyzedAt": "2026-12-12T00:14:28.846Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -7464,7 +7466,7 @@
       }
     },
     "https://github.com/obra/superpowers|skills/writing-skills/SKILL.md": {
-      "sha": "09d76b79dd4080fe4dcc9bfb3c54d05dbff8a563",
+      "sha": "fc60efbf2fef0eef1a2380a003eaa690ae4d246e",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-writing-skills",
@@ -7522,9 +7524,9 @@
           }
         },
         "github": {
-          "stars": 303443,
-          "lastPush": "2026-10-21T21:34:31Z",
-          "openIssuesAndPullRequests": 345,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -7534,14 +7536,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "8cb3ac68c6d8c4bb46886b998b09af7989643cab8bd0e46ee86dd62e64546bbe",
-        "analyzedAt": "2026-10-22T12:57:05.589Z",
+        "contentSha": "cbcc3623470fe1a73b81c5f67fd61856e7fe9318129661949355976872bab233",
+        "analyzedAt": "2026-12-12T00:14:29.110Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/obra/superpowers|skills/using-git-worktrees/SKILL.md": {
-      "sha": "1381dacb3516b94382dd6ec736ede21ee8ede2b3",
+      "sha": "6c582179f7859f267ff34de225828f69dd208430",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-using-git-worktrees",
@@ -7595,9 +7597,9 @@
           }
         },
         "github": {
-          "stars": 302529,
-          "lastPush": "2026-10-20T15:30:53Z",
-          "openIssuesAndPullRequests": 393,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -7607,14 +7609,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "8cfb86f121269e8f7f12361e6795c4f6738828340e28964c9229d365666c9edd",
-        "analyzedAt": "2026-10-20T19:32:25.192Z",
+        "contentSha": "6bbbcfc3efe0babb016239d0a9faa487a5dc4714e4a20f45994c19950a3ecdd0",
+        "analyzedAt": "2026-12-12T00:14:29.190Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/obra/superpowers|skills/finishing-a-development-branch/SKILL.md": {
-      "sha": "fa8aecaf8813f1b19d19996f7957d1b0121f2d9c",
+      "sha": "88794d2723179b2eb546c9145b981df462dfab9e",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-finishing-a-development-branch",
@@ -7668,9 +7670,9 @@
           }
         },
         "github": {
-          "stars": 302529,
-          "lastPush": "2026-10-20T15:30:53Z",
-          "openIssuesAndPullRequests": 393,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -7680,14 +7682,14 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "8db5a922b242dd4e1bf824cb91c13b3e8d8e8a86d6ceaf7f0774eb9cce909d65",
-        "analyzedAt": "2026-10-20T19:32:25.341Z",
+        "contentSha": "7824c297fbe22e14d21d7622c7ebdc24c23aac3e2887762586ab2de860a8f9b9",
+        "analyzedAt": "2026-12-12T00:14:29.442Z",
         "updatedAt": null,
         "qualityScore": 0
       }
     },
     "https://github.com/obra/superpowers|skills/diagnosing-superpowers/SKILL.md": {
-      "sha": "dda2692d528574c410b118a6de545d6afc7eb047",
+      "sha": "4fc8bcc051b20add71312a7f6e9303551853d449",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-obra-superpowers-skills-diagnosing-superpowers",
@@ -7741,9 +7743,9 @@
           }
         },
         "github": {
-          "stars": 302888,
-          "lastPush": "2026-10-21T02:14:16Z",
-          "openIssuesAndPullRequests": 348,
+          "stars": 336445,
+          "lastPush": "2026-12-12T00:03:16Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -7753,8 +7755,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "3143de8695c5a2d63e8b1675f33837578076f464deb127c2ebdd0b46fceef886",
-        "analyzedAt": "2026-10-21T12:53:48.014Z",
+        "contentSha": "ab305a571efeeaf0273c2401328e8ab87caf99747664360da4b420846260b601",
+        "analyzedAt": "2026-12-12T00:14:29.535Z",
         "updatedAt": null,
         "qualityScore": 0
       }
