@@ -794,7 +794,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/setup-matt-pocock-skills/SKILL.md": {
-      "sha": "200b2da1d7b759971d3c2fa9a2f4aabfe671c9e0",
+      "sha": "abea3e8d98f559c3ec8b436bbf1d9fa848f1da78",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-setup-matt-pocock-skills",
@@ -857,9 +857,9 @@
           }
         },
         "github": {
-          "stars": 341904,
-          "lastPush": "2026-12-07T11:12:22Z",
-          "openIssuesAndPullRequests": 240,
+          "stars": 346289,
+          "lastPush": "2026-12-13T20:52:23Z",
+          "openIssuesAndPullRequests": 234,
           "license": "MIT",
           "archived": false
         },
@@ -869,8 +869,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "14c6910d9475413c7f5bc515de24d2e1534b221b0e41ef13cc3fc828b66e43f5",
-        "analyzedAt": "2026-12-07T20:35:37.815Z",
+        "contentSha": "bdfbc45bd2fc944ffd0ea11eec9d2fcbe95e0c5448b514a4720ccb357482f91f",
+        "analyzedAt": "2026-12-13T22:39:56.532Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -6575,7 +6575,7 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "e35d1faed7f6e68395209edb09c6e8860d8165e5",
+      "sha": "ea2949367c6d0a2ff0f481fe4886debddd40ef2f",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
@@ -6635,9 +6635,9 @@
           }
         },
         "github": {
-          "stars": 495716,
-          "lastPush": "2026-12-10T23:44:03Z",
-          "openIssuesAndPullRequests": 1311,
+          "stars": 498365,
+          "lastPush": "2026-12-13T22:39:12Z",
+          "openIssuesAndPullRequests": 1176,
           "license": "MIT",
           "archived": false
         },
@@ -6647,8 +6647,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "ea422ab849427b83eee8427c8d43033fb1d1c554cd893b480ea161d4909b783c",
-        "analyzedAt": "2026-12-10T23:49:05.146Z",
+        "contentSha": "783996c2f730bdb84a0c1f9645267215e4bdcbdaea0b84550a61c841cd09ff11",
+        "analyzedAt": "2026-12-13T22:39:52.748Z",
         "updatedAt": null,
         "qualityScore": 0
       }
