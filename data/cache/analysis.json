@@ -643,7 +643,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/improve-codebase-architecture/SKILL.md": {
-      "sha": "db3607813c0ed43f546253376f7389a091f39ca7",
+      "sha": "a639f12dd5978f3323f81161df96e80c209dc0fd",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-improve-codebase-architecture",
@@ -702,9 +702,9 @@
           }
         },
         "github": {
-          "stars": 339171,
-          "lastPush": "2026-12-04T15:41:11Z",
-          "openIssuesAndPullRequests": 251,
+          "stars": 347312,
+          "lastPush": "2026-12-14T16:37:47Z",
+          "openIssuesAndPullRequests": 229,
           "license": "MIT",
           "archived": false
         },
@@ -714,8 +714,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "94c7082a62baa44c612e007c2f33d5a2b71a450ee80fe5d137c2bc69ef95fa26",
-        "analyzedAt": "2026-12-04T15:45:35.100Z",
+        "contentSha": "8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2",
+        "analyzedAt": "2026-12-15T03:17:19.339Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -3007,7 +3007,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/productivity/teach/SKILL.md": {
-      "sha": "493fa3bae0dada971c4dfb965790e56920b1dced",
+      "sha": "f99a4833485b8d9137aa0c85123e65b4aa1c583a",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-productivity-teach",
@@ -3067,9 +3067,9 @@
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 347312,
+          "lastPush": "2026-12-14T16:37:47Z",
+          "openIssuesAndPullRequests": 229,
           "license": "MIT",
           "archived": false
         },
@@ -3079,8 +3079,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "550482c2d674b085c9043b87bfdc14a8f2ec453c736119e7fcbb1e9332bffeba",
-        "analyzedAt": "2026-10-20T18:47:19.124Z"
+        "contentSha": "daddaa2b6bfad40135e2b422be1b9a6e8b240552d39177264c56ead9b3284add",
+        "analyzedAt": "2026-12-15T03:17:19.528Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/codebase-design/SKILL.md": {
@@ -3234,7 +3236,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/code-review/SKILL.md": {
-      "sha": "6a5906e2d1592602aee7f72e4d36f9f52e5ad6d0",
+      "sha": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-code-review",
@@ -3288,9 +3290,9 @@
           }
         },
         "github": {
-          "stars": 339171,
-          "lastPush": "2026-12-04T15:41:11Z",
-          "openIssuesAndPullRequests": 251,
+          "stars": 347312,
+          "lastPush": "2026-12-14T16:37:47Z",
+          "openIssuesAndPullRequests": 229,
           "license": "MIT",
           "archived": false
         },
@@ -3300,8 +3302,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
-        "analyzedAt": "2026-12-04T15:45:35.699Z",
+        "contentSha": "a3f74e069e9f8fc81fd11471dd16f4002f81bd7abb84c4879a4461b5f17bba81",
+        "analyzedAt": "2026-12-15T03:17:19.685Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -6575,7 +6577,7 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "ea2949367c6d0a2ff0f481fe4886debddd40ef2f",
+      "sha": "d757cce2235799c575eee190365afcc67d4c1104",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
@@ -6635,9 +6637,9 @@
           }
         },
         "github": {
-          "stars": 498365,
-          "lastPush": "2026-12-13T22:39:12Z",
-          "openIssuesAndPullRequests": 1176,
+          "stars": 499664,
+          "lastPush": "2026-12-15T03:13:36Z",
+          "openIssuesAndPullRequests": 1144,
           "license": "MIT",
           "archived": false
         },
@@ -6647,8 +6649,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "783996c2f730bdb84a0c1f9645267215e4bdcbdaea0b84550a61c841cd09ff11",
-        "analyzedAt": "2026-12-13T22:39:52.748Z",
+        "contentSha": "e5ce6acae75e72f25f45a5ee7377b16a9bb77c8e90654aec59faecb635cc902a",
+        "analyzedAt": "2026-12-15T03:17:16.658Z",
         "updatedAt": null,
         "qualityScore": 0
       }
