@@ -3309,7 +3309,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement/SKILL.md": {
-      "sha": "0bdad7612a70fdf6f6dbd7be50eac9f6969a2318",
+      "sha": "b67dbe22d62b6cf90d74315d176c4d42db2cc099",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement",
@@ -3368,9 +3368,9 @@
           }
         },
         "github": {
-          "stars": 339171,
-          "lastPush": "2026-12-04T15:41:11Z",
-          "openIssuesAndPullRequests": 251,
+          "stars": 348413,
+          "lastPush": "2026-12-15T13:20:28Z",
+          "openIssuesAndPullRequests": 228,
           "license": "MIT",
           "archived": false
         },
@@ -3380,8 +3380,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "2012221c05eab3e98073ef075d67e1e9b34c2319082c79f9048fac519925727c",
-        "analyzedAt": "2026-12-04T15:45:35.806Z",
+        "contentSha": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
+        "analyzedAt": "2026-12-16T02:52:33.772Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -7764,7 +7764,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|.agents/skills/security-review/SKILL.md": {
-      "sha": "3a83447a7dacec888cabff7150ac682546669bae",
+      "sha": "9c04a83e85e831eea442d989b5ed98763810b779",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-agents-skills-security-review",
@@ -7823,9 +7823,9 @@
           }
         },
         "github": {
-          "stars": 307645,
-          "lastPush": "2026-11-20T01:13:45Z",
-          "openIssuesAndPullRequests": 138,
+          "stars": 323547,
+          "lastPush": "2026-12-16T02:51:03Z",
+          "openIssuesAndPullRequests": 284,
           "license": "MIT",
           "archived": false
         },
@@ -7835,8 +7835,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "1bffd0cb53bca22fd9a5b6d9a350649f2d648a9c15a92184ecae7d4c2e0484dd",
-        "analyzedAt": "2026-11-20T15:59:28.982Z",
+        "contentSha": "4fbe43156808eba683bf1f805505b4ca538bd4e2b25d06b510c86cd26be5cab3",
+        "analyzedAt": "2026-12-16T02:52:35.195Z",
         "updatedAt": null,
         "qualityScore": 0
       }
