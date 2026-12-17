@@ -3469,7 +3469,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/wayfinder/SKILL.md": {
-      "sha": "34e2fcad2a5deb7a0e45bf4d59edaed82664b7b7",
+      "sha": "86c3ccac5f012d064e195a169c8d4995c8d8adaf",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-wayfinder",
@@ -3528,9 +3528,9 @@
           }
         },
         "github": {
-          "stars": 345616,
-          "lastPush": "2026-12-12T09:21:12Z",
-          "openIssuesAndPullRequests": 231,
+          "stars": 350379,
+          "lastPush": "2026-12-17T12:00:34Z",
+          "openIssuesAndPullRequests": 228,
           "license": "MIT",
           "archived": false
         },
@@ -3540,8 +3540,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "ef9b0a18d1300f0b5ffbda6c70e6c040b222b5d59deefd433963d34d428cfa5a",
-        "analyzedAt": "2026-12-12T22:59:14.920Z",
+        "contentSha": "b607096a028c2c22e51d332beca34f31ae03c51a52d2e4c6aed3a2e7561ac514",
+        "analyzedAt": "2026-12-17T14:02:55.951Z",
         "updatedAt": null,
         "qualityScore": 0
       }
