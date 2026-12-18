@@ -6577,7 +6577,7 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "1fd09ee5d37ee059f59279c9d14bf4bd032d4747",
+      "sha": "b201df2939f22efaf9e56a0a6ae99d16e1e98917",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
@@ -6637,9 +6637,9 @@
           }
         },
         "github": {
-          "stars": 501583,
-          "lastPush": "2026-12-16T17:49:35Z",
-          "openIssuesAndPullRequests": 1186,
+          "stars": 503566,
+          "lastPush": "2026-12-18T13:42:24Z",
+          "openIssuesAndPullRequests": 1073,
           "license": "MIT",
           "archived": false
         },
@@ -6649,8 +6649,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "f02862acdf1f12422c69c816dc72b7ac81f43ed9072d653da9b6726b5e7138e8",
-        "analyzedAt": "2026-12-16T17:50:25.691Z",
+        "contentSha": "f007357d9355ec063dc9f897de620957bb72a267cee1f46a51efced887344e59",
+        "analyzedAt": "2026-12-18T13:43:06.634Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -8825,7 +8825,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|.agents/skills/tdd-workflow/SKILL.md": {
-      "sha": "78fc6e258448b9b56b0e55711bb505bf89aae456",
+      "sha": "348fdd0ae6bfb8e5038dc1e8f49e4f1f3992d47c",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-agents-skills-tdd-workflow",
@@ -8884,9 +8884,9 @@
           }
         },
         "github": {
-          "stars": 307645,
-          "lastPush": "2026-11-20T01:13:45Z",
-          "openIssuesAndPullRequests": 138,
+          "stars": 324574,
+          "lastPush": "2026-12-18T13:21:00Z",
+          "openIssuesAndPullRequests": 216,
           "license": "MIT",
           "archived": false
         },
@@ -8901,8 +8901,8 @@
           ]
         },
         "registry": null,
-        "contentSha": "95935e86a3dd0d399d962d106d15e23023a89f2d621ae51cfa7fa41fdfd403e8",
-        "analyzedAt": "2026-11-20T15:59:29.123Z",
+        "contentSha": "20bd0effa17a3fa2e9f7d07e0a63fd355f68d8c723cec5ad6679629a66de3b76",
+        "analyzedAt": "2026-12-18T13:43:10.116Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -9823,7 +9823,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|.agents/skills/strategic-compact/SKILL.md": {
-      "sha": "a4164df44b0ba1a7c557fd9e65591bbfdfef3c05",
+      "sha": "6ce863ef41959aef5e36c25fdbe1a0d23131f7f7",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-agents-skills-strategic-compact",
@@ -9882,9 +9882,9 @@
           }
         },
         "github": {
-          "stars": 284730,
-          "lastPush": "2026-10-20T14:51:29Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 324574,
+          "lastPush": "2026-12-18T13:21:00Z",
+          "openIssuesAndPullRequests": 216,
           "license": "MIT",
           "archived": false
         },
@@ -9894,8 +9894,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "bf1429dbc4ece055ba2ff79b9dc3e926cfa1a39101a88ee8467de062d1a0e7f3",
-        "analyzedAt": "2026-10-20T19:32:30.923Z",
+        "contentSha": "3769550c851bf38a85f6e805e3b179e9098139b3869a036d7466fd02bff48d2c",
+        "analyzedAt": "2026-12-18T13:43:10.403Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -10049,7 +10049,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|.agents/skills/e2e-testing/SKILL.md": {
-      "sha": "5187aeaa3dd0dafc54fe5c0da5a85ded870c5153",
+      "sha": "dcd1b374a7bda1eb37e53e627c0988d337de8e6f",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-agents-skills-e2e-testing",
@@ -10108,20 +10108,25 @@
           }
         },
         "github": {
-          "stars": 284730,
-          "lastPush": "2026-10-20T14:51:29Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 324574,
+          "lastPush": "2026-12-18T13:21:00Z",
+          "openIssuesAndPullRequests": 216,
           "license": "MIT",
           "archived": false
         },
         "health": "active",
         "scan": {
-          "label": "scanned, no flags",
-          "flags": []
+          "label": "scanned, flags found",
+          "flags": [
+            {
+              "id": "obfuscated-url",
+              "summary": "Obfuscated URL. The text uses a disguised scheme, a raw IP host, or an encoded http scheme."
+            }
+          ]
         },
         "registry": null,
-        "contentSha": "8cfa22c35e5370c1f85400921d27e259cc99ba67a890625412bf2fc650a1d038",
-        "analyzedAt": "2026-10-20T19:32:31.385Z",
+        "contentSha": "76f5296acc616a3826beb9aed51ecab53a3f8dc2f80171de91da2694b9855650",
+        "analyzedAt": "2026-12-18T13:43:10.267Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -10504,12 +10509,12 @@
       }
     },
     "https://github.com/affaan-m/ecc|.agents/skills/verification-loop/SKILL.md": {
-      "sha": "1a0dca129ea345708f94d237890e40e7caf18d13",
+      "sha": "c85ed97cb526d5fd20b3b29ef29bfe68a760dba3",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-agents-skills-verification-loop",
         "name": "verification-loop",
-        "description": "A comprehensive verification system for Claude Code sessions. Use when verifying a Claude Code session's work before claiming it is complete.",
+        "description": "Verify coding changes with project-pinned build, type, lint, test, security, and diff checks. Use when verifying work after completing a feature or refactor, before creating a PR, or when quality gates must pass.",
         "sourceUrl": "https://www.skills.sh/affaan-m/ecc/verification-loop",
         "repo": "https://github.com/affaan-m/ecc",
         "path": ".agents/skills/verification-loop/SKILL.md",
@@ -10559,20 +10564,25 @@
           }
         },
         "github": {
-          "stars": 293101,
-          "lastPush": "2026-10-30T03:06:42Z",
-          "openIssuesAndPullRequests": 183,
+          "stars": 324574,
+          "lastPush": "2026-12-18T13:21:00Z",
+          "openIssuesAndPullRequests": 216,
           "license": "MIT",
           "archived": false
         },
         "health": "active",
         "scan": {
-          "label": "scanned, no flags",
-          "flags": []
+          "label": "scanned, flags found",
+          "flags": [
+            {
+              "id": "credential-path",
+              "summary": "Credential or keychain path. The text names an SSH key, cloud credential file, keychain, or browser login store."
+            }
+          ]
         },
         "registry": null,
-        "contentSha": "f6e87522c6ca40473c005a87225344760be632ff363eb9343b675db11a584583",
-        "analyzedAt": "2026-10-30T14:04:59.867Z",
+        "contentSha": "0dd18cefab09b35dcf1b0d30b2622cfaa1d82e1fc0488f1d94794014ba34fa17",
+        "analyzedAt": "2026-12-18T13:43:10.557Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -10652,12 +10662,12 @@
       }
     },
     "https://github.com/affaan-m/ecc|.agents/skills/eval-harness/SKILL.md": {
-      "sha": "8b60b99b1aa09d0c9b7eb1d22cf1de9396be80ea",
+      "sha": "fdc01a1e23b511806572731ae41a4daed1f4ba58",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-agents-skills-eval-harness",
         "name": "eval-harness",
-        "description": "Formal evaluation framework for Claude Code sessions implementing eval-driven development (EDD) principles. Use when a Claude Code workflow needs a formal eval before it is trusted or changed.",
+        "description": "Define and run capability and regression evaluations for Codex tasks. Use when specifying success criteria, measuring reliability, or comparing baseline and candidate behavior.",
         "sourceUrl": "https://www.skills.sh/affaan-m/ecc/eval-harness",
         "repo": "https://github.com/affaan-m/ecc",
         "path": ".agents/skills/eval-harness/SKILL.md",
@@ -10719,9 +10729,9 @@
           }
         },
         "github": {
-          "stars": 284730,
-          "lastPush": "2026-10-20T14:51:29Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 324574,
+          "lastPush": "2026-12-18T13:21:00Z",
+          "openIssuesAndPullRequests": 216,
           "license": "MIT",
           "archived": false
         },
@@ -10731,8 +10741,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "49a5a10975860bb2d7e3c4e260ff19b6580e43f5fbc7770b32dece02dde48e49",
-        "analyzedAt": "2026-10-20T19:32:32.581Z",
+        "contentSha": "bf6a6e63e79f4de3c4b5c5c9e02b83bbe6dbc703cdefafa135ea2170625ac215",
+        "analyzedAt": "2026-12-18T13:43:10.871Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -10964,7 +10974,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|.kiro/skills/search-first/SKILL.md": {
-      "sha": "0cfd23063896faddbe71c5a51e7bd264957251b2",
+      "sha": "4ed7848d26aa5d22c3d761652ea7ca08070dec7a",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-kiro-skills-search-first",
@@ -10992,37 +11002,41 @@
         "env": [],
         "tools": [],
         "hasScriptsDir": false,
-        "mentionsNetwork": false,
+        "mentionsNetwork": true,
         "compatibility": {
           "claude-code": {
             "status": "compatible",
             "reasons": [
-              "Claude Code can load this file. description is the field it uses to decide when to apply the skill, and name falls back to the directory name."
+              "Claude Code can load this file. description is the field it uses to decide when to apply the skill, and name falls back to the directory name.",
+              "The skill text mentions a network command or an http URL."
             ]
           },
           "codex": {
             "status": "compatible",
             "reasons": [
-              "Codex can load this file. The current parser requires a non-empty description and a name of at most 64 characters. Extra frontmatter keys are ignored."
+              "Codex can load this file. The current parser requires a non-empty description and a name of at most 64 characters. Extra frontmatter keys are ignored.",
+              "The skill text mentions a network command or an http URL."
             ]
           },
           "hermes": {
             "status": "compatible",
             "reasons": [
-              "Hermes can load this file. The validator requires name, description, and a body after frontmatter."
+              "Hermes can load this file. The validator requires name, description, and a body after frontmatter.",
+              "The skill text mentions a network command or an http URL."
             ]
           },
           "openclaw": {
             "status": "compatible",
             "reasons": [
-              "OpenClaw loads a skill that has name and description. With no metadata.openclaw block, the skill stays eligible unless config disables it."
+              "OpenClaw loads a skill that has name and description. With no metadata.openclaw block, the skill stays eligible unless config disables it.",
+              "The skill text mentions a network command or an http URL."
             ]
           }
         },
         "github": {
-          "stars": 284730,
-          "lastPush": "2026-10-20T14:51:29Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 324574,
+          "lastPush": "2026-12-18T13:21:00Z",
+          "openIssuesAndPullRequests": 216,
           "license": "MIT",
           "archived": false
         },
@@ -11032,8 +11046,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "11fd42cf56e09cc2e27c3f08afc84cfb78cb5f25c3617dc0ecaa53676d8b337b",
-        "analyzedAt": "2026-10-20T19:32:33.193Z",
+        "contentSha": "8507577ec9f9c5a382398f66ae94953e7a57d231e9c7ce3f1f1c623144202ffe",
+        "analyzedAt": "2026-12-18T13:43:10.717Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -13887,7 +13901,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|docs/ja-JP/skills/jira-integration/SKILL.md": {
-      "sha": "ceb02558a0cb8fd726dcbc369316323d7991617d",
+      "sha": "e9794e678a12e16b38ded5bf5a060715f16ea4a4",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-docs-ja-jp-skills-jira-integration",
@@ -13946,9 +13960,9 @@
           }
         },
         "github": {
-          "stars": 284730,
-          "lastPush": "2026-10-20T14:51:29Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 324574,
+          "lastPush": "2026-12-18T13:21:00Z",
+          "openIssuesAndPullRequests": 216,
           "license": "MIT",
           "archived": false
         },
@@ -13958,8 +13972,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "29423179597a201aab6203bd4b2b8acc8731667503596e06e318496a501d5bb7",
-        "analyzedAt": "2026-10-20T19:32:39.046Z",
+        "contentSha": "3cb03de4fbdc2d214163d01ba48991942bcd57cecef60174274006bac45fc8e9",
+        "analyzedAt": "2026-12-18T13:43:11.017Z",
         "updatedAt": null,
         "qualityScore": 0
       }
