@@ -10206,7 +10206,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|docs/ja-JP/skills/security-scan/SKILL.md": {
-      "sha": "4059cbc15814c3e2a90027efe01d62cb33f9fea2",
+      "sha": "597c1f1eb6179aeffdf0629b6fc123118927941d",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-docs-ja-jp-skills-security-scan",
@@ -10264,9 +10264,9 @@
           }
         },
         "github": {
-          "stars": 284730,
-          "lastPush": "2026-10-20T14:51:29Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 324902,
+          "lastPush": "2026-12-19T10:14:38Z",
+          "openIssuesAndPullRequests": 195,
           "license": "MIT",
           "archived": false
         },
@@ -10276,8 +10276,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "a45331c7cbe04ad3350d4f1cbb6ea51bd2b06f0a959bd51c528690ce859c02d5",
-        "analyzedAt": "2026-10-20T19:32:31.690Z",
+        "contentSha": "fbe058df02387a0c22468a7845fd1e2340a4bfe3b13e5ea23f0e6b20587fe9e0",
+        "analyzedAt": "2026-12-19T13:00:34.399Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -10509,7 +10509,7 @@
       }
     },
     "https://github.com/affaan-m/ecc|.agents/skills/verification-loop/SKILL.md": {
-      "sha": "c85ed97cb526d5fd20b3b29ef29bfe68a760dba3",
+      "sha": "9130e8af67b4fe32e2b9e2d99ccd5e0aedeb4ca8",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-affaan-m-ecc-agents-skills-verification-loop",
@@ -10564,9 +10564,9 @@
           }
         },
         "github": {
-          "stars": 324574,
-          "lastPush": "2026-12-18T13:21:00Z",
-          "openIssuesAndPullRequests": 216,
+          "stars": 324902,
+          "lastPush": "2026-12-19T10:14:38Z",
+          "openIssuesAndPullRequests": 195,
           "license": "MIT",
           "archived": false
         },
@@ -10581,8 +10581,8 @@
           ]
         },
         "registry": null,
-        "contentSha": "0dd18cefab09b35dcf1b0d30b2622cfaa1d82e1fc0488f1d94794014ba34fa17",
-        "analyzedAt": "2026-12-18T13:43:10.557Z",
+        "contentSha": "7393b25acd6ffc2397714dac27d0529be05a3d156acc274988a20099ebbd34b8",
+        "analyzedAt": "2026-12-19T13:00:34.243Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -19079,6 +19079,84 @@
         "registry": null,
         "contentSha": "77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2",
         "analyzedAt": "2026-12-04T15:45:36.610Z",
+        "updatedAt": null,
+        "qualityScore": 0
+      }
+    },
+    "https://github.com/mattpocock/skills|skills/in-progress/ea/SKILL.md": {
+      "sha": "b71e11233f802f452732cc88b2c96202ffaabaaf",
+      "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
+      "record": {
+        "id": "gh-mattpocock-skills-skills-in-progress-ea",
+        "name": "ea",
+        "description": "Your executive assistant: hand it anything, it remembers what it learns, and you never manage its context.",
+        "sourceUrl": "https://www.skills.sh/mattpocock/skills/ea",
+        "repo": "https://github.com/mattpocock/skills",
+        "path": "skills/in-progress/ea/SKILL.md",
+        "author": "mattpocock",
+        "tags": [],
+        "category": "uncategorized",
+        "frontmatterKeys": [
+          "name",
+          "description",
+          "disable-model-invocation"
+        ],
+        "sources": [
+          {
+            "name": "skills.sh",
+            "url": "https://www.skills.sh/mattpocock/skills/ea"
+          }
+        ],
+        "bins": [],
+        "env": [],
+        "tools": [],
+        "hasScriptsDir": false,
+        "mentionsNetwork": false,
+        "compatibility": {
+          "claude-code": {
+            "status": "compatible",
+            "reasons": [
+              "Claude Code can load this file. description is the field it uses to decide when to apply the skill, and name falls back to the directory name.",
+              "The file sets Claude Code fields such as context, hooks, paths, or when_to_use."
+            ]
+          },
+          "codex": {
+            "status": "compatible",
+            "reasons": [
+              "Codex can load this file. The current parser requires a non-empty description and a name of at most 64 characters. Extra frontmatter keys are ignored.",
+              "Claude Code fields such as context, hooks, or paths are ignored by Codex."
+            ]
+          },
+          "hermes": {
+            "status": "compatible",
+            "reasons": [
+              "Hermes can load this file. The validator requires name, description, and a body after frontmatter.",
+              "Claude Code fields such as context, hooks, or paths are ignored by Hermes."
+            ]
+          },
+          "openclaw": {
+            "status": "compatible",
+            "reasons": [
+              "OpenClaw loads a skill that has name and description. With no metadata.openclaw block, the skill stays eligible unless config disables it.",
+              "Claude Code fields such as context, hooks, or paths are ignored by OpenClaw."
+            ]
+          }
+        },
+        "github": {
+          "stars": 352623,
+          "lastPush": "2026-12-19T08:55:17Z",
+          "openIssuesAndPullRequests": 227,
+          "license": "MIT",
+          "archived": false
+        },
+        "health": "active",
+        "scan": {
+          "label": "scanned, no flags",
+          "flags": []
+        },
+        "registry": null,
+        "contentSha": "ea85dd879e71c3f782b882d9819902e5c5480fa35c0b9dc36fe69953c6c6da33",
+        "analyzedAt": "2026-12-19T13:00:32.756Z",
         "updatedAt": null,
         "qualityScore": 0
       }
