@@ -6577,12 +6577,12 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "b201df2939f22efaf9e56a0a6ae99d16e1e98917",
+      "sha": "4c3e01abca857a674adac25726823e6f7ce25ecc",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
         "name": "reverse-engineer-anything",
-        "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.",
+        "description": "Reverse engineer native, JVM, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA, and build agent environments (AgentEnv bundles) of web applications from a live instance or a capture, and of Linux desktop apps with a task from a request. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.",
         "sourceUrl": "https://www.skills.sh/morluto/rea/reverse-engineer-anything",
         "repo": "https://github.com/morluto/rea",
         "path": ".agents/skills/reverse-engineer-anything/SKILL.md",
@@ -6637,9 +6637,9 @@
           }
         },
         "github": {
-          "stars": 503566,
-          "lastPush": "2026-12-18T13:42:24Z",
-          "openIssuesAndPullRequests": 1073,
+          "stars": 505238,
+          "lastPush": "2026-12-20T13:06:42Z",
+          "openIssuesAndPullRequests": 1092,
           "license": "MIT",
           "archived": false
         },
@@ -6649,8 +6649,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "f007357d9355ec063dc9f897de620957bb72a267cee1f46a51efced887344e59",
-        "analyzedAt": "2026-12-18T13:43:06.634Z",
+        "contentSha": "c1fa2280856f1fe61c3b2c06069b1073fa7567b052c94694141eefba711b8aa6",
+        "analyzedAt": "2026-12-20T13:07:23.460Z",
         "updatedAt": null,
         "qualityScore": 0
       }
