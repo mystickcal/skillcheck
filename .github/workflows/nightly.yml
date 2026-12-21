@@ -6,12 +6,10 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
-  pages: write
-  id-token: write
+  contents: read
 
 concurrency:
-  group: pages
+  group: nightly-ingest
   cancel-in-progress: false
 
 jobs:
@@ -20,7 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          fetch-depth: 20
+          persist-credentials: false
       - uses: actions/setup-node@v4
         with:
           node-version: 22
@@ -33,23 +31,6 @@ jobs:
           INGEST_SKILLSSH_MAX: "200"
           INGEST_SKILLSSH_POOL: "4000"
         run: npm run ingest
-      - name: Commit data to main
-        run: |
-          if [ "$GITHUB_REF" != "refs/heads/main" ]; then
-            echo "Refusing to publish ingested data from $GITHUB_REF. Nightly publish runs on main."
-            exit 1
-          fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data
-          if git diff --cached --quiet; then
-            echo "No data changes."
-          else
-            git commit -m "Update ingested skill metadata"
-            git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
-          fi
       - run: npm test
       - run: npm run build
         env:
@@ -60,17 +41,45 @@ jobs:
           PUBLIC_UMAMI_SRC: ${{ vars.PUBLIC_UMAMI_SRC }}
           PUBLIC_UMAMI_WEBSITE_ID: ${{ vars.PUBLIC_UMAMI_WEBSITE_ID }}
           PUBLIC_GA4_MEASUREMENT_ID: G-BNS7F8KX6P
-      - uses: actions/upload-pages-artifact@v3
+      - name: Seal data proposal
+        id: seal
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          git diff --quiet HEAD -- . ':(exclude)data'
+          git ls-files --others --exclude-standard -z > "$RUNNER_TEMP/skillcheck-untracked"
+          test ! -s "$RUNNER_TEMP/skillcheck-untracked"
+          allowed=(data/cache/analysis.json data/cache/github.json data/skills.json)
+          git diff --quiet HEAD -- . ':(exclude)data/cache/analysis.json' ':(exclude)data/cache/github.json' ':(exclude)data/skills.json'
+          test "$(realpath "$RUNNER_TEMP")" = "$RUNNER_TEMP"
+          proposal=$(mktemp -d -- "$RUNNER_TEMP/skillcheck-proposal.XXXXXXXX")
+          mkdir -m 700 -- "$proposal/data" "$proposal/data/cache"
+          printf 'path=%s\n' "$proposal" >> "$GITHUB_OUTPUT"
+          total=0
+          for path in "${allowed[@]}"; do
+            test "$(git ls-tree HEAD -- "$path" | cut -d ' ' -f1)" = 100644
+            test -f "$path" && test ! -L "$path"
+            test "$(realpath "$path")" = "$GITHUB_WORKSPACE/$path"
+            node -e 'JSON.parse(require("fs").readFileSync(process.argv[1], "utf8"))' "$path"
+            total=$((total + $(stat -c %s "$path")))
+            # The existing tracked inputs already total 34.9 MB. Keep a fixed
+            # 48 MiB aggregate limit for this public, exact three-file proposal.
+            if (( total > 48 * 1024 * 1024 )); then
+              printf 'Generated proposal exceeds 48 MiB after %s (%s bytes)\n' "$path" "$total" >&2
+              exit 1
+            fi
+            (set -o noclobber; cat -- "$path" > "$proposal/$path")
+          done
+          printf '%s\n' "$GITHUB_SHA" > "$proposal/base-sha.txt"
+          printf '%s\n' "$GITHUB_RUN_ID" > "$proposal/run-id.txt"
+          printf '%s\n' "$GITHUB_RUN_ATTEMPT" > "$proposal/run-attempt.txt"
+          test -z "$(find "$proposal" -type l -print -quit)"
+          (cd "$proposal" && sha256sum base-sha.txt run-id.txt run-attempt.txt "${allowed[@]}" > sha256sums.txt)
+      - name: Preserve reviewed-ingest proposal input
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
-          path: dist
-
-  deploy:
-    needs: ingest
-    runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - name: Deploy to GitHub Pages
-        id: deployment
-        uses: actions/deploy-pages@v4
+          name: skillcheck-ingest-proposal-${{ github.run_id }}-${{ github.run_attempt }}-${{ github.sha }}
+          path: ${{ steps.seal.outputs.path }}
+          if-no-files-found: error
+          retention-days: 3
