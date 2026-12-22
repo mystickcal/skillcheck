@@ -3,7 +3,7 @@ import { HOSTED_FORM_URL, newsletterEnabled, newsletterEndpoint } from "../lib/n
 
 const enabled = newsletterEnabled(import.meta.env.PUBLIC_NEWSLETTER_ENABLED);
 const endpoint = newsletterEndpoint(import.meta.env.PUBLIC_NEWSLETTER_GATEWAY);
-const turnstileKey = import.meta.env.PUBLIC_NEWSLETTER_TURNSTILE_SITE_KEY ?? "";
+const turnstileKey = import.meta.env.PUBLIC_NEWSLETTER_TURNSTILE_SITE_KEY || "0x4AAAAAAFBia0Hk9m-LtriD";
 const safeTurnstile = /^[A-Za-z0-9_-]{8,128}$/.test(turnstileKey) ? turnstileKey : "";
 ---
 
@@ -26,7 +26,7 @@ const safeTurnstile = /^[A-Za-z0-9_-]{8,128}$/.test(turnstileKey) ? turnstileKey
           <span>Weekly email about new and updated agent skills. Unsubscribe any time.</span>
         </label>
         {safeTurnstile && (
-          <div class="cf-turnstile" data-sitekey={safeTurnstile} data-action="newsletter_signup" />
+          <div class="cf-turnstile" data-sitekey={safeTurnstile} data-action="skillcheck_signup" data-size="flexible" />
         )}
         <p>
           <button type="submit">Send confirmation email</button>
@@ -57,6 +57,10 @@ const safeTurnstile = /^[A-Za-z0-9_-]{8,128}$/.test(turnstileKey) ? turnstileKey
       if (busy || !form.reportValidity()) return;
       const data = new FormData(form);
       const turnstile = data.get("cf-turnstile-response");
+      if (!turnstile) {
+        if (status) status.textContent = 'Please wait for the security check, then try again. If it does not load, refresh this page.';
+        return;
+      }
       const body = subscriptionBody({
         email: String(data.get("email") ?? ""),
         company: String(data.get("company") ?? ""),
@@ -91,6 +95,9 @@ const safeTurnstile = /^[A-Za-z0-9_-]{8,128}$/.test(turnstileKey) ? turnstileKey
         if (status) status.textContent = ERROR_MESSAGE;
       } finally {
         busy = false;
+        const widget = form.querySelector('.cf-turnstile');
+        const cf = (window as Window & { turnstile?: { reset: (element: Element) => void } }).turnstile;
+        if (widget) cf?.reset(widget);
         if (button) button.disabled = false;
       }
     });
