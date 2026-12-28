@@ -3309,7 +3309,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement/SKILL.md": {
-      "sha": "b67dbe22d62b6cf90d74315d176c4d42db2cc099",
+      "sha": "ea1acc82d956cbb24b6425ceeb7b11eaf91ffb31",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement",
@@ -3368,9 +3368,9 @@
           }
         },
         "github": {
-          "stars": 348413,
-          "lastPush": "2026-12-15T13:20:28Z",
-          "openIssuesAndPullRequests": 228,
+          "stars": 359230,
+          "lastPush": "2026-12-28T16:13:44Z",
+          "openIssuesAndPullRequests": 227,
           "license": "MIT",
           "archived": false
         },
@@ -3380,8 +3380,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "8985000d99a4634448f5c82000ef67e65aee9502355a9b90d0b4bc45207b3edb",
-        "analyzedAt": "2026-12-16T02:52:33.772Z",
+        "contentSha": "0e058861263cb768724e3bbe1a768e10e414268a3a3c617911cd9a8674f6ab69",
+        "analyzedAt": "2026-12-28T17:34:27.201Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -6577,7 +6577,7 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "58ab8ca1915acd3ede56355d1abacff62b56eaed",
+      "sha": "0ffada6a37ad8fc63b9a069172d2e57604e5abc1",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
@@ -6637,9 +6637,9 @@
           }
         },
         "github": {
-          "stars": 512306,
-          "lastPush": "2026-12-27T14:16:57Z",
-          "openIssuesAndPullRequests": 1052,
+          "stars": 513801,
+          "lastPush": "2026-12-28T17:33:39Z",
+          "openIssuesAndPullRequests": 1091,
           "license": "MIT",
           "archived": false
         },
@@ -6649,8 +6649,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "d617f954340abb87f09d7c902a49e2da1c512feb94c0dbe6ff77817eab0b22b9",
-        "analyzedAt": "2026-12-27T14:17:51.679Z",
+        "contentSha": "ae8ee77034a6529a04b315eb6bc1a7ba2579e75d8224ea3d832742e3fae0b486",
+        "analyzedAt": "2026-12-28T17:34:24.038Z",
         "updatedAt": null,
         "qualityScore": 0
       }
