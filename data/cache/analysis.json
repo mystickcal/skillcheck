@@ -6577,7 +6577,7 @@
       }
     },
     "https://github.com/morluto/rea|.agents/skills/reverse-engineer-anything/SKILL.md": {
-      "sha": "0ffada6a37ad8fc63b9a069172d2e57604e5abc1",
+      "sha": "4e302e5ffca9cb26669e6a05da6b2be379c1da17",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-morluto-rea-agents-skills-reverse-engineer-anything",
@@ -6637,9 +6637,9 @@
           }
         },
         "github": {
-          "stars": 513801,
-          "lastPush": "2026-12-28T17:33:39Z",
-          "openIssuesAndPullRequests": 1091,
+          "stars": 516719,
+          "lastPush": "2026-12-30T14:55:27Z",
+          "openIssuesAndPullRequests": 1081,
           "license": "MIT",
           "archived": false
         },
@@ -6649,8 +6649,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "ae8ee77034a6529a04b315eb6bc1a7ba2579e75d8224ea3d832742e3fae0b486",
-        "analyzedAt": "2026-12-28T17:34:24.038Z",
+        "contentSha": "c86263dc28abd4a230d0d93c1b0a4165ac8d7f76e395202285c1b8bb6d80cd08",
+        "analyzedAt": "2026-12-30T14:56:42.604Z",
         "updatedAt": null,
         "qualityScore": 0
       }
