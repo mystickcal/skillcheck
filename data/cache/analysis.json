@@ -643,7 +643,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/improve-codebase-architecture/SKILL.md": {
-      "sha": "a639f12dd5978f3323f81161df96e80c209dc0fd",
+      "sha": "50e74f994e825429647e48593aae99e0370599d8",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-improve-codebase-architecture",
@@ -702,9 +702,9 @@
           }
         },
         "github": {
-          "stars": 347312,
-          "lastPush": "2026-12-14T16:37:47Z",
-          "openIssuesAndPullRequests": 229,
+          "stars": 365707,
+          "lastPush": "2027-01-02T14:01:32Z",
+          "openIssuesAndPullRequests": 233,
           "license": "MIT",
           "archived": false
         },
@@ -714,8 +714,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "8617e4fe3fcbf5d5bcdd21999165cf72573c25b61e545779c84acdd76c8309f2",
-        "analyzedAt": "2026-12-15T03:17:19.339Z",
+        "contentSha": "22f63723ec822a885d1ff2b7b3a41bf0573a6262969cb1ac2201949a72bb3f4b",
+        "analyzedAt": "2027-01-02T14:19:26.650Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -794,7 +794,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/setup-matt-pocock-skills/SKILL.md": {
-      "sha": "13895e3e466d750c350a666ed24097c7ffd74bdd",
+      "sha": "0ed022098a6f4156dd1fa6df31c63f9106bc606d",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-setup-matt-pocock-skills",
@@ -857,9 +857,9 @@
           }
         },
         "github": {
-          "stars": 349348,
-          "lastPush": "2026-12-16T08:07:36Z",
-          "openIssuesAndPullRequests": 226,
+          "stars": 365707,
+          "lastPush": "2027-01-02T14:01:32Z",
+          "openIssuesAndPullRequests": 233,
           "license": "MIT",
           "archived": false
         },
@@ -869,8 +869,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "f127d9014f637ee69c6544477c81835fa675da82490e06aff6d3e6028092cacd",
-        "analyzedAt": "2026-12-16T17:50:28.054Z",
+        "contentSha": "efc862f636df004234f8d813162108a3ec6a720f69b1109078189fd5edadc844",
+        "analyzedAt": "2027-01-02T14:19:26.747Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -3086,7 +3086,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/codebase-design/SKILL.md": {
-      "sha": "3f63c8146dd2604b419c929e9876b90c30d410e9",
+      "sha": "c811f65613af1d6acd733d14f747dc4a7fe9431d",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-codebase-design",
@@ -3140,9 +3140,9 @@
           }
         },
         "github": {
-          "stars": 298449,
-          "lastPush": "2026-10-19T15:52:15Z",
-          "openIssuesAndPullRequests": 200,
+          "stars": 365707,
+          "lastPush": "2027-01-02T14:01:32Z",
+          "openIssuesAndPullRequests": 233,
           "license": "MIT",
           "archived": false
         },
@@ -3152,8 +3152,10 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "2c20617f87ec8af6a434859f381b2f061a69b530444e74eb39e78bb016a6d1e2",
-        "analyzedAt": "2026-10-20T18:47:19.283Z"
+        "contentSha": "e0bbed3596aff4545bea16fb6df0d41c2ace3940e966df46647cbb70daefc414",
+        "analyzedAt": "2027-01-02T14:19:26.903Z",
+        "updatedAt": null,
+        "qualityScore": 0
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/diagnosing-bugs/SKILL.md": {
@@ -3309,7 +3311,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement/SKILL.md": {
-      "sha": "ea1acc82d956cbb24b6425ceeb7b11eaf91ffb31",
+      "sha": "2ee6f2df78125546b1192e67f6bcc51ee924f9b0",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement",
@@ -3368,9 +3370,9 @@
           }
         },
         "github": {
-          "stars": 359230,
-          "lastPush": "2026-12-28T16:13:44Z",
-          "openIssuesAndPullRequests": 227,
+          "stars": 365707,
+          "lastPush": "2027-01-02T14:01:32Z",
+          "openIssuesAndPullRequests": 233,
           "license": "MIT",
           "archived": false
         },
@@ -3380,8 +3382,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "0e058861263cb768724e3bbe1a768e10e414268a3a3c617911cd9a8674f6ab69",
-        "analyzedAt": "2026-12-28T17:34:27.201Z",
+        "contentSha": "44d12c1784e8be6fb08f884492e60429853e836c74c61b439f382a73a2b42fe6",
+        "analyzedAt": "2027-01-02T14:19:27.045Z",
         "updatedAt": null,
         "qualityScore": 0
       }
@@ -4820,7 +4822,7 @@
       }
     },
     "https://github.com/mattpocock/skills|skills/engineering/implement-spec/SKILL.md": {
-      "sha": "df8aaa393c2e704f10fddff348fb4699d3d31887",
+      "sha": "e8aeae75b290ce53283303f9260163abe2b43a11",
       "rulesVersion": "claude-code@1,codex@1,hermes@1,openclaw@1",
       "record": {
         "id": "gh-mattpocock-skills-skills-engineering-implement-spec",
@@ -4879,9 +4881,9 @@
           }
         },
         "github": {
-          "stars": 340175,
-          "lastPush": "2026-12-05T12:05:08Z",
-          "openIssuesAndPullRequests": 245,
+          "stars": 365707,
+          "lastPush": "2027-01-02T14:01:32Z",
+          "openIssuesAndPullRequests": 233,
           "license": "MIT",
           "archived": false
         },
@@ -4891,8 +4893,8 @@
           "flags": []
         },
         "registry": null,
-        "contentSha": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
-        "analyzedAt": "2026-12-05T16:10:59.799Z",
+        "contentSha": "b0d48254b21d7b340ee03e5b2298f28eb456e87dc05c1009971eb45f7d84960b",
+        "analyzedAt": "2027-01-02T14:19:27.234Z",
         "updatedAt": null,
         "qualityScore": 0
       }
